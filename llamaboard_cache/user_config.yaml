@@ -1,0 +1,5 @@
+cache_dir: null
+hub_name: modelscope
+lang: zh
+last_model: Qwen1.5-7B-Chat
+path_dict: {}
